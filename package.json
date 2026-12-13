@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.133.0",
-    "@fastify/static": "^10.1.6",
+    "@fastify/static": "^10.1.12",
     "cheerio": "^1.2.0",
     "croner": "^10.0.1",
     "fast-xml-parser": "^5.11.2",
